@@ -11,6 +11,8 @@ The user interface is broken into several distinct and logical sections.  Each s
     - Execute - Generates the report based off the parsed scan.  Duplicated by the Red 'Scan Summary' section.  
 
 * Scans
+
+    ![Scans Menu](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/scans_menu.png?raw=true)    
     - Merge Nessus - This will let you select multiple .nessus files and merge them all into a singular file based off of scan policies.  This allows you to consolidate hundreds of scans into a single file upload for eMASS artifacts.  If file size is an issue, you can choose to merge the files in chunks of between 5 and 50 hosts per file.  The scan files can also be used in the Asset Manager section of eMASS.
 
     - Split Nessus - This is the inverse of the Merge Nessus function.  This will take a single .nessus file and split it into multiple .nessus files, one per host.  This makes it easy to remove 'bad' hosts in a scan and replace those scans with 'good' host scans.
@@ -21,10 +23,14 @@ The user interface is broken into several distinct and logical sections.  Each s
 Help
  
 * Help 
+
+    ![Help Menu](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/help_menu.png?raw=true)
     - Help - Shows a basic overview of the steps to use the application.
     - About - Shows the current version and release information.
  
 # Report Options (Yellow Region)
+
+![Report Options](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/report_options.png?raw=true)
 
 This region of the application allows you to enter information to be outputted on the POAM/RAR tabs of the report.  The data fields that accept user input are:
 
@@ -49,7 +55,9 @@ This region of the application allows you to enter information to be outputted o
     This region also allows you to select/deselect the various tabs that will be generated in the resulting Excel file.  The check boxes are automatically checked/unchecked  based on the scan files that are parsed, but you can update the selections as you need once the parsing is completed.  The report details are listed in the 'Generating Reports' section of this document.
  
 # Generator Options (Teal Region)
- 
+
+![Generator Options](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/generator_options.png?raw=true) 
+
 This region allows you to change some of the inner workings of the application to suit your needs as a package developer.  The details for those options are listed below.
 
 * Exclude ACAS Plugins Published Less Than X Days Ago
@@ -119,12 +127,16 @@ This region allows you to change some of the inner workings of the application t
  
 # Scan Drop (Blue Region)
  
+![Scan Drop](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/scan_drop.png?raw=true)
+
 This region is where you can drag and drop your scan files and other artifacts onto the application.  As you drop them, they will populate in the "Selected Scan Files" below.  You can also click the Blue "Import" button to open a file selection dialog to do the same.  Any non-supported files will be ignored.  
 
 **Point to note** - Dropping thousands of files on this Blue region can cause the application to freeze for a few seconds.   If that happens, just wait until the application unfreezes.
 
 # Selected Scan Files (Green Region)
  
+![Selected Scan Files](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/selected_scan_files.png?raw=true)
+
 This table populates with scan file data for all the selected scan files.  The table is sortable by clicking on the column headers.  Individual scan results can be deleted by clicking on the "DEL" button in the specific files row.  To clear the entire table of scan files, click on the "CLEAR" button to the left of the table.  After reviewing all the selected files populated in this table, click on the Green "Parse" button to begin processing each file.  
 
 As the scan files are parsed, the Yellow "Report Options" section will pre-select the applicable report types based on the scans read.  For instance, the POAM and RAR check boxes will automatically check for any CKL, ACAS or SCAP files read in.  The ACAS Unique IAVM check box will automatically check once an ACAS file is read in.  The only report that won't automatically check is the SCAP/CKL Issues report as this report will take an extensive amount of time to render when large numbers of files are submitted.
@@ -132,6 +144,8 @@ As the scan files are parsed, the Yellow "Report Options" section will pre-selec
 Depending on the speed of your computer and the "Processing Intensity" selected above, this parsing process can take a while to complete.  The overall status and progress will be displayed at the bottom of the application along with an ETA for completion.
  
 # Scan Summary (Red Region)
+
+![Scan Summary](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/scan_summary.png?raw=true)
 
 Once all the files are parsed, the applicable scan information will be populated in this table.  This summary will show a brief list of details for each host per scan file, including information like the number of findings per category and the credential status for each scan.  To clear this information, click on the "CLEAR" button to the left of the table.  Once you are satisfied with the review of this table, click on the Red "Report" button to begin generating the report file.		
 
