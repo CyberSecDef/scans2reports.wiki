@@ -4,6 +4,7 @@ The user interface is broken into several distinct and logical sections.  Each s
 
 ## Main Menu
 * File
+![File Menu](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/file_menu.png?raw=true)
     - Select Scans - Used to select multiple scan files.  Can be used multiple times to select scan files in different locations.  Duplicated by the Blue 'Scan Drop' region of the application.
     - Parse Scans - Parses the selected scan file.  Can be used multiple times if needed as updated scans are imported.  Duplicated by the Green 'Selected Scan Files' region of the application.
     - Execute - Generates the report based off the parsed scan.  Duplicated by the Red 'Scan Summary' section.  
