@@ -32,19 +32,19 @@ This region of the application allows you to enter information to be outputted o
 
 * POC Name
 
-The name for the main point of contact for the package.  When utilizing the command line version of the application, this can be specified using the "-n" or "--name" arguments (e.g. scans2reports.exe --name "Robert Weber").
+    The name for the main point of contact for the package.  When utilizing the command line version of the application, this can be specified using the "-n" or "--name" arguments (e.g. scans2reports.exe --name "Robert Weber").
     
 * POC Phone Number
 
-The phone number for that POC.  When utilizing the command line version of the application, this can be specified using the "-p" or "--phone" arguments (e.g. scans2reports.exe --phone "800-555-1212").
+    The phone number for that POC.  When utilizing the command line version of the application, this can be specified using the "-p" or "--phone" arguments (e.g. scans2reports.exe --phone "800-555-1212").
 
 * POC Email
 
-The email address for that POC.  When utilizing the command line version of the application, this can be specified using the "-e" or "--email" arguments (e.g. scans2reports.exe --command "wwwdaze2000@gmail.com").
+    The email address for that POC.  When utilizing the command line version of the application, this can be specified using the "-e" or "--email" arguments (e.g. scans2reports.exe --command "wwwdaze2000@gmail.com").
 
 * Report Execution
 
-This region also allows you to select/deselect the various tabs that will be generated in the resulting Excel file.  The check boxes are automatically checked/unchecked  based on the scan files that are parsed, but you can update the selections as you need once the parsing is completed.  The report details are listed in the 'Generating Reports' section of this document.
+    This region also allows you to select/deselect the various tabs that will be generated in the resulting Excel file.  The check boxes are automatically checked/unchecked  based on the scan files that are parsed, but you can update the selections as you need once the parsing is completed.  The report details are listed in the 'Generating Reports' section of this document.
  
 # Generator Options (Teal Region)
  
