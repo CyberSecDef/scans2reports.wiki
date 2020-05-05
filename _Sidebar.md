@@ -7,6 +7,6 @@
     * [Graphical User Interface](https://github.com/CyberSecDef/scans2reports/wiki/Graphical-User-Interface)
     * [Command Line Interface](https://github.com/CyberSecDef/scans2reports/wiki/Command-Line-Interface)
 * [Generated Reports](https://github.com/CyberSecDef/scans2reports/wiki/Generated-Reports)
-* Errors
+* [Errors](https://github.com/CyberSecDef/scans2reports/wiki/Errors)
 * Future Changes
 
