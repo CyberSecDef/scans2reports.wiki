@@ -16,3 +16,7 @@ The source for the application is written in Python (3.7+) but is cross compiled
 Viewing Source/Forking
 
 The source code is available for anyone to download from the GitHub repository.  If any developers are interested in making their own 'version', they can fork the source code to their own repository.  Any code updates submitted by external developers will be reviewed on a case by case basis for inclusion in the master branch.
+
+# Viewing Source/Forking
+
+The source code is available for anyone to download from the GitHub repository.  If any developers are interested in making their own 'version', they can fork the source code to their own repository.  Any code updates submitted by external developers will be reviewed on a case by case basis for inclusion in the master branch.
