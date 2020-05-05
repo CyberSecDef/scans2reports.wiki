@@ -28,7 +28,7 @@ This region of the application allows you to enter information to be outputted o
 
 * Organization Name
 
-The name of the over-arching command or organization the package belongs to.  This could be a base, a tenant, a company, etc.  When utilizing the command line version of the application, this can be specified using the "-c" or "--command" arguments (e.g. scans2reports.exe --command "Cyber Trackr Live").
+    The name of the over-arching command or organization the package belongs to.  This could be a base, a tenant, a company, etc.  When utilizing the command line version of the application, this can be specified using the "-c" or "--command" arguments (e.g. scans2reports.exe --command "Cyber Trackr Live").
 
 * POC Name
 
