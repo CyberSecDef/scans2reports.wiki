@@ -1,5 +1,7 @@
 Welcome to the scans2reports wiki!
 
+![Scans To Reports](https://github.com/CyberSecDef/scans2reports/blob/master/screenshots/scans_to_reports.png?raw=true)
+
 # Overview
 Scans To Reports is the current version of a set of projects that have been ongoing since 2015.  The first version of this tool was a PowerShell v2.0 script that would parse scans and generate an eMASS compatible POAM/RAR.  The overall goal of that project has been maintained and enhanced over the various iterations, culminating in this new cross platform tool suite.  
 
