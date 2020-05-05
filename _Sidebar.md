@@ -5,7 +5,7 @@
 * Application Layout
     * [Bottom Line Up Front](https://github.com/CyberSecDef/scans2reports/wiki/Application-BLUF)
     * [Graphical User Interface](https://github.com/CyberSecDef/scans2reports/wiki/Graphical-User-Interface)
-    * Command Line Interface
+    * [Command Line Interface](https://github.com/CyberSecDef/scans2reports/wiki/Command-Line-Interface)
 * Reports
 * Errors
 * Future Changes
