@@ -11,18 +11,18 @@ The scan related functions can all be executed via direct command line parameter
 * optional arguments:
 
     * -i, --skip-info - Skip Informational Findings
-    * -fd, --finding-details	Whether or not to include the finding details in the POAM/RAR Comments
-    * -g, --gui             	Use the GUI instead of the console
-    * -hd, --host-details   	Show affected devices as hostname [SCAN_TYPE - Ver: #, Rel/Feed: # ] on the POAM/RAR tabs
-    * -l, --lower-risk      	Automatically Lower Risk on POAM
-    * --mitigation-statements {blank,poam,ckl,both} Import Mitigation Methods (blank, poam, ckl, both)
-    * --predisposing-conditions “PREDISPOSING_CONDITIONS” Enter default Predisposing Conditions
-    * -s, --scd             	Prefill Estimated SCD to POAM
-    * --test-results {add,convert,close} Add, Close or Convert CCI Mismatches
+    * -fd, --finding-details - Whether or not to include the finding details in the POAM/RAR Comments
+    * -g, --gui - Use the GUI instead of the console
+    * -hd, --host-details - Show affected devices as hostname [SCAN_TYPE - Ver: #, Rel/Feed: # ] on the POAM/RAR tabs
+    * -l, --lower-risk - Automatically Lower Risk on POAM
+    * --mitigation-statements {blank,poam,ckl,both} - Import Mitigation Methods (blank, poam, ckl, both)
+    * --predisposing-conditions "PREDISPOSING_CONDITIONS" - Enter default Predisposing Conditions
+    * -s, --scd - Prefill Estimated SCD to POAM
+    * --test-results {add,convert,close} - Add, Close or Convert CCI Mismatches
     * -t THREADS, --threads THREADS - How intensive should the generator run (1-3).  Defaults to 2.
-    * -x EXCLUDE_PLUGINS, --exclude-plugins EXCLUDE_PLUGINS Exclude plugins newer than this number of days.  Defaults to 30.
-    * -c COMMAND, --command COMMAND Add Responsible Command/Organization Caption to POAM
-    * -e EMAIL, --email EMAIL Add POC Email Address to POAM
-    * -n NAME, --name NAME   Add POC Name to POAM
-    * -p PHONE, --phone PHONE Add POC Phone Number to POAM
-    * -h, --help            	Show this help message and exit
+    * -x EXCLUDE_PLUGINS, --exclude-plugins EXCLUDE_PLUGINS - Exclude plugins newer than this number of days.  Defaults to 30
+    * -c COMMAND, --command "COMMAND" - Add Responsible Command/Organization Caption to POAM
+    * -e EMAIL, --email "EMAIL"  - Add POC Email Address to POAM
+    * -n NAME, --name "NAME" - Add POC Name to POAM
+    * -p PHONE, --phone "PHONE" - Add POC Phone Number to POAM
+    * -h, --help - Show this help message and exit
