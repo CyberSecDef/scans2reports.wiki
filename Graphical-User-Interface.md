@@ -40,12 +40,14 @@ The email address for that POC.  When utilizing the command line version of the 
     * Report Execution
 This region also allows you to select/deselect the various tabs that will be generated in the resulting Excel file.  The check boxes are automatically checked/unchecked  based on the scan files that are parsed, but you can update the selections as you need once the parsing is completed.  The report details are listed in the 'Generating Reports' section of this document.
  
-Generator Options (Teal Region)
+* Generator Options (Teal Region)
  
-This region allows you to change some of the inner workings of the application to suit your needs as a package developer.  The details for those options are listed below.
-Exclude ACAS Plugins Published Less Than X Days Ago
-For most eMASS packages, ACAS plugins that are brand new do new have to be included in the final report sent to eMASS.  This field allows you to select the number of days allowed in that grace period.  This field defaults to 30 days, meaning a plugin that was released by Tenable 20 days ago would not show up on the POAM tab.  
+    This region allows you to change some of the inner workings of the application to suit your needs as a package developer.  The details for those options are listed below.
+
+    * Exclude ACAS Plugins Published Less Than X Days Ago
+    For most eMASS packages, ACAS plugins that are brand new do new have to be included in the final report sent to eMASS. This field allows you to select the number of days allowed in that grace period.  This field defaults to 30 days, meaning a plugin that was released by Tenable 20 days ago would not show up on the POAM tab.  
 When utilizing the command line version of the application, this can be specified using the "-x" or "--exclude-plugins" arguments (e.g. scans2reports.exe -x 25)
+
 Skip CAT IV (Informational)
 This setting ensures any non-necessary CAT IV findings are not parsed, so they won't impact any of the report tabs.  There are certain CAT IV plugins that are required for various functions in this application, such as 10399 which enumerates local users or 22869 which enumerates installed software.  The CAT IV plugins that are used to determine those data sets will always be parsed, but any plugins outside this list of requirements will be skipped.  This helps ensure the POAM/RAR tabs are not littered with hundreds of rows of unimportant findings.
 When utilizing the command line version of the application, this can be specified using the "-i" or "--skip-info" arguments (e.g. scans2reports.exe --skip-info)
