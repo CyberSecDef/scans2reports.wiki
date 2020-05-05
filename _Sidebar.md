@@ -5,13 +5,6 @@
 * Application Layout
     * Bottom Line Up Front
     * Graphical User Interface
-        * Main Menu
-        * Report Options
-        * Generator Options
-        * Scans
-        * Selected Scans
-        * Scan Summary
-        * Status/Progress
     * Command Line Interface
 * Reports
 * Errors
