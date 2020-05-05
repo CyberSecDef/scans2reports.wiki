@@ -2,7 +2,7 @@
 
 The user interface is broken into several distinct and logical sections.  Each section serves a distinct purpose and the overall application flow is from top to bottom.
 
-* Main Menu
+## Main Menu
 * File
     - Select Scans - Used to select multiple scan files.  Can be used multiple times to select scan files in different locations.  Duplicated by the Blue 'Scan Drop' region of the application.
     - Parse Scans - Parses the selected scan file.  Can be used multiple times if needed as updated scans are imported.  Duplicated by the Green 'Selected Scan Files' region of the application.
