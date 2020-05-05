@@ -3,7 +3,7 @@
 * [Interfaces](https://github.com/CyberSecDef/scans2reports/wiki/Interfaces)
 * [Where and How To Get](https://github.com/CyberSecDef/scans2reports/wiki/Where-And-How-To-Get-This-Utility)
 * Application Layout
-    * Bottom Line Up Front
+    * [Bottom Line Up Front](https://github.com/CyberSecDef/scans2reports/wiki/Application-BLUF)
     * Graphical User Interface
     * Command Line Interface
 * Reports
