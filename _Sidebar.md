@@ -6,9 +6,9 @@
     * Bottom Line Up Front
     * Graphical User Interface
         * Main Menu
-        * Report Options (Yellow Section)
-        * Generator Options (Teal Section)
-        * Scans (Blue Section)
-        * Selected Scans (Green Section)
-        * Scan Summary (Red Section)
+        * Report Options
+        * Generator Options
+        * Scans
+        * Selected Scans
+        * Scan Summary
 
