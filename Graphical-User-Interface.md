@@ -3,23 +3,24 @@
 The user interface is broken into several distinct and logical sections.  Each section serves a distinct purpose and the overall application flow is from top to bottom.
 
 * Main Menu
-    * Files
-        - Select Scans - Used to select multiple scan files.  Can be used multiple times to select scan files in different locations.  Duplicated by the Blue 'Scan Drop' region of the application.
-        - Parse Scans - Parses the selected scan file.  Can be used multiple times if needed as updated scans are imported.  Duplicated by the Green 'Selected Scan Files' region of the application.
-        - Execute - Generates the report based off the parsed scan.  Duplicated by the Red 'Scan Summary' section.  
+* File
+    - Select Scans - Used to select multiple scan files.  Can be used multiple times to select scan files in different locations.  Duplicated by the Blue 'Scan Drop' region of the application.
+    - Parse Scans - Parses the selected scan file.  Can be used multiple times if needed as updated scans are imported.  Duplicated by the Green 'Selected Scan Files' region of the application.
+    - Execute - Generates the report based off the parsed scan.  Duplicated by the Red 'Scan Summary' section.  
 
-    * Scans
-        - Merge Nessus - This will let you select multiple .nessus files and merge them all into a singular file based off of scan policies.  This allows you to consolidate hundreds of scans into a single file upload for eMASS artifacts.  If file size is an issue, you can choose to merge the files in chunks of between 5 and 50 hosts per file.  The scan files can also be used in the Asset Manager section of eMASS.
-Split Nessus - This is the inverse of the Merge Nessus function.  This will take a single .nessus file and split it into multiple .nessus files, one per host.  This makes it easy to remove 'bad' hosts in a scan and replace those scans with 'good' host scans.
+* Scans
+    - Merge Nessus - This will let you select multiple .nessus files and merge them all into a singular file based off of scan policies.  This allows you to consolidate hundreds of scans into a single file upload for eMASS artifacts.  If file size is an issue, you can choose to merge the files in chunks of between 5 and 50 hosts per file.  The scan files can also be used in the Asset Manager section of eMASS.
 
-        - Update CKL - This will let you select an old CKL file and copy all of the statuses, comments and finding details to a new CKL file.  This comes in handy when updating from one release (V1R2) to the next (V1R2).  The key used for the translation between CKL files is the vulnerability ID (V-12345), so changes between versions are likely not to yield great results.
+    - Split Nessus - This is the inverse of the Merge Nessus function.  This will take a single .nessus file and split it into multiple .nessus files, one per host.  This makes it easy to remove 'bad' hosts in a scan and replace those scans with 'good' host scans.
 
-        - Open Results Folder - This will open the 'results' folder the application uses to store the resulting reports using whatever platform option is available (Windows File Explorer, Nautilus, etc.).
+    - Update CKL - This will let you select an old CKL file and copy all of the statuses, comments and finding details to a new CKL file.  This comes in handy when updating from one release (V1R2) to the next (V1R2).  The key used for the translation between CKL files is the vulnerability ID (V-12345), so changes between versions are likely not to yield great results.
+
+    - Open Results Folder - This will open the 'results' folder the application uses to store the resulting reports using whatever platform option is available (Windows File Explorer, Nautilus, etc.).
 Help
  
-    * Help 
-        - Help - Shows a basic overview of the steps to use the application.
-        - About - Shows the current version and release information.
+* Help 
+    - Help - Shows a basic overview of the steps to use the application.
+    - About - Shows the current version and release information.
  
 * Report Options (Yellow Region)
 
