@@ -8,5 +8,5 @@
     * [Command Line Interface](https://github.com/CyberSecDef/scans2reports/wiki/Command-Line-Interface)
 * [Generated Reports](https://github.com/CyberSecDef/scans2reports/wiki/Generated-Reports)
 * [Errors](https://github.com/CyberSecDef/scans2reports/wiki/Errors)
-* Future Changes
+* [Future Changes](https://github.com/CyberSecDef/scans2reports/wiki/Future-Changes)
 
