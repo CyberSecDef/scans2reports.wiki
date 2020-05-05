@@ -6,14 +6,12 @@ The scan related functions can all be executed via direct command line parameter
 
 * required arguments:
 
-    input_folder - The folder to collect scans from.
+    **input_folder** - The folder to collect scans from.
 
 * optional arguments:
 
-**-i, --skip-info** - Skip Informational Findings
-
-**-fd, --finding-details** - Whether or not to include the finding details in the POAM/RAR Comments
-
+    * **-i, --skip-info** - Skip Informational Findings
+    * **-fd, --finding-details** - Whether or not to include the finding details in the POAM/RAR Comments
     * **-g, --gui** - Use the GUI instead of the console
     * **-hd, --host-details** - Show affected devices as hostname [SCAN_TYPE - Ver: #, Rel/Feed: # ] on the POAM/RAR tabs
     * **-l, --lower-risk** - Automatically Lower Risk on POAM
