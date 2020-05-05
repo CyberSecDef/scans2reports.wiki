@@ -22,36 +22,36 @@ Help
     - Help - Shows a basic overview of the steps to use the application.
     - About - Shows the current version and release information.
  
-* Report Options (Yellow Region)
+# Report Options (Yellow Region)
 
-    This region of the application allows you to enter information to be outputted on the POAM/RAR tabs of the report.  The data fields that accept user input are:
+This region of the application allows you to enter information to be outputted on the POAM/RAR tabs of the report.  The data fields that accept user input are:
 
-    * Organization Name
+* Organization Name
 The name of the over-arching command or organization the package belongs to.  This could be a base, a tenant, a company, etc.  When utilizing the command line version of the application, this can be specified using the "-c" or "--command" arguments (e.g. scans2reports.exe --command "Cyber Trackr Live").
 
-    * POC Name
+* POC Name
 The name for the main point of contact for the package.  When utilizing the command line version of the application, this can be specified using the "-n" or "--name" arguments (e.g. scans2reports.exe --name "Robert Weber").
     
-    * POC Phone #
+* POC Phone #
 The phone number for that POC.  When utilizing the command line version of the application, this can be specified using the "-p" or "--phone" arguments (e.g. scans2reports.exe --phone "800-555-1212").
 
-    * POC Email
+* POC Email
 The email address for that POC.  When utilizing the command line version of the application, this can be specified using the "-e" or "--email" arguments (e.g. scans2reports.exe --command "wwwdaze2000@gmail.com").
 
-    * Report Execution
+* Report Execution
 This region also allows you to select/deselect the various tabs that will be generated in the resulting Excel file.  The check boxes are automatically checked/unchecked  based on the scan files that are parsed, but you can update the selections as you need once the parsing is completed.  The report details are listed in the 'Generating Reports' section of this document.
  
-* Generator Options (Teal Region)
+# Generator Options (Teal Region)
  
-    This region allows you to change some of the inner workings of the application to suit your needs as a package developer.  The details for those options are listed below.
+This region allows you to change some of the inner workings of the application to suit your needs as a package developer.  The details for those options are listed below.
 
-    * Exclude ACAS Plugins Published Less Than X Days Ago
+* Exclude ACAS Plugins Published Less Than X Days Ago
 
     For most eMASS packages, ACAS plugins that are brand new do new have to be included in the final report sent to eMASS. This field allows you to select the number of days allowed in that grace period.  This field defaults to 30 days, meaning a plugin that was released by Tenable 20 days ago would not show up on the POAM tab.  
 
     When utilizing the command line version of the application, this can be specified using the "-x" or "--exclude-plugins" arguments (e.g. scans2reports.exe -x 25)
 
-    * Skip CAT IV (Informational)
+* Skip CAT IV (Informational)
 
     This setting ensures any non-necessary CAT IV findings are not parsed, so they won't impact any of the report tabs. There are certain CAT IV plugins that are required for various functions in this application, such as 10399 which enumerates local users or 22869 which enumerates installed software.  The CAT IV plugins that are used to determine those data sets will always be parsed, but any plugins outside this list of requirements will be skipped.  This helps ensure the POAM/RAR tabs are not littered with hundreds of rows of unimportant findings.
 
