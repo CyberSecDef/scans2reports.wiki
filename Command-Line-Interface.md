@@ -4,11 +4,11 @@ The scan related functions can all be executed via direct command line parameter
 
 > usage: scans2reports.exe [-i] [-fd] [-g] [-hd] [-l] [--mitigation-statements {blank,poam,ckl,both}] [--predisposing-conditions PREDISPOSING_CONDITIONS] [-s] [--test-results {add,convert,close}] [-t THREADS] [-x EXCLUDE_PLUGINS] [-c COMMAND] [-e EMAIL] [-n NAME] [-p PHONE] [-h] [input_folder]
 
-* required arguments:
+# required arguments:
 
     **input_folder** - The folder to collect scans from.
 
-* optional arguments:
+# optional arguments:
 
     * **-i, --skip-info** - Skip Informational Findings
     * **-fd, --finding-details** - Whether or not to include the finding details in the POAM/RAR Comments
