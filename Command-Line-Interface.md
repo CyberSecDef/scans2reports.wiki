@@ -5,7 +5,8 @@ The scan related functions can all be executed via direct command line parameter
 > usage: scans2reports.exe [-i] [-fd] [-g] [-hd] [-l] [--mitigation-statements {blank,poam,ckl,both}] [--predisposing-conditions PREDISPOSING_CONDITIONS] [-s] [--test-results {add,convert,close}] [-t THREADS] [-x EXCLUDE_PLUGINS] [-c COMMAND] [-e EMAIL] [-n NAME] [-p PHONE] [-h] [input_folder]
 
 * required arguments:
-    input_folder          	The folder to collect scans from.
+
+    input_folder - The folder to collect scans from.
 
 * optional arguments:
 -i, --skip-info       	Skip Informational Findings
