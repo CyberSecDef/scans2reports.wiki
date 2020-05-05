@@ -23,7 +23,7 @@ Help
  
 * Report Options (Yellow Region)
 
-This region of the application allows you to enter information to be outputted on the POAM/RAR tabs of the report.  The data fields that accept user input are:
+    This region of the application allows you to enter information to be outputted on the POAM/RAR tabs of the report.  The data fields that accept user input are:
 
     * Organization Name
 The name of the over-arching command or organization the package belongs to.  This could be a base, a tenant, a company, etc.  When utilizing the command line version of the application, this can be specified using the "-c" or "--command" arguments (e.g. scans2reports.exe --command "Cyber Trackr Live").
