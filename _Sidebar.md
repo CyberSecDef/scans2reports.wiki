@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/CyberSecDef/scans2reports/wiki)
